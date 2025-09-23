@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food & Drink Menu</title>
+  <style>
+    .parent{
+      background-color: lightskyblue;
+      border-radius: 10px;
+    }
+    .parent > h1.main-title {
+      color: darkblue;
+    }
+    .parent > h2 {
+      color: darkred;
+    }
+    .special + h2 {
+      color: green;
+    }
+    .special ~ h5 {
+      color: orange;
+    }
+    .child h2 {
+      color: purple;
+    }
+    .child > p {
+      color: brown;
+    }
+    .child ~ h2 {
+      color: crimson;
+    }
+    .child ~ h3 {
+      color: teal;
+    }
+    h3 + p {
+      color: chocolate;
+    }
+    .extra > h2 {
+      color: maroon;
+    }
+    .extra h4 {
+      color: navy;
+    }
+    .extra h4 + p {
+      color: darkgreen;
+    }
+  </style>
+</head>
+<body>
+  <div class="parent">
+    <h1 class="main-title">Gourmet Menu</h1>
+    <h2>Appetizers</h2>
+    <h1 class="special">Truffle Risotto</h1>
+    <h2>Seafood Salad</h2>
+    <h5>Chef's Recommendation</h5>
+
+    <div class="child">
+      <p>Classic Bruschetta</p>
+      <h5>Fresh Oysters</h5>
+      <h2>Clam Chowder</h2>
+      <ul>
+        <li>Garlic Bread</li>
+        <li>Extra Cheese</li>
+      </ul>
+    </div>
+
+    <p>Seasonal Fruit Tart</p>
+    <h2>Dessert Specials</h2>
+
+    <h3>Chocolate Lava Cake</h3>
+    <p class="highlight">Warm, gooey center with vanilla ice cream.</p>
+
+    <h3>Crème Brûlée</h3>
+    <p>Classic French dessert with caramelized sugar crust.</p>
+
+    <div class="extra">
+      <h2>Beverages</h2>
+      <h4>Coffee</h4>
+      <p>Espresso, Latte, Cappuccino</p>
+      <h4>Tea</h4>
+      <p>Green, Earl Grey, Chamomile</p>
+      <h4>Soft Drinks</h4>
+      <p>Cola, Lemonade, Ginger Ale</p>
+    </div>
+  </div>
+</body>
+</html>
